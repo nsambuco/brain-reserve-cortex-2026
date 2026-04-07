@@ -59,7 +59,7 @@ with the ADNI Data Use Agreement, which prohibits public redistribution of
 participant-level identifiers. Researchers who require the original ADNI
 participant IDs — for example, to link these data to other ADNI variables —
 may contact the corresponding author,
-**Nicola Sambuco (nicola.sambuco@uniba.it)**, upon reasonable request and
+**Nicola Sambuco (nicola.sambuco@uniba.it)**, upon request and
 subject to their own active ADNI Data Use Agreement.
 
 The full raw dataset and additional processing scripts are similarly available
