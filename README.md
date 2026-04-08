@@ -83,7 +83,7 @@ included.
 | `ExecFunc_change` | Change in executive function composite |
 | `ComplexAttention_change` | Change in complex attention composite |
 | `Memory_change` | Change in memory composite |
-| `LateralVentricles_resid` | Lateral ventricle volume residuals (age, sex, TIV removed) |
+| `LateralVentricles_resid` | Lateral ventricle volume residuals (age, sex, visit, TIV removed) |
 | `Hippocampus_resid` | Hippocampal volume residuals |
 | `Thalamus_resid` | Total thalamic volume residuals |
 
