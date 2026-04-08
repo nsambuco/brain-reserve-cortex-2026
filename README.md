@@ -263,7 +263,7 @@ If you use this code or data in your work, please cite:
 > Antonucci LA, Pergola G, Taurisano P. Brain reserve and cognitive
 > trajectories: Baseline volumetry of the lateral ventricles, hippocampus,
 > and thalamic nuclei predicts future cognitive trajectories more robustly
-> than atrophy rate. *Cortex* (2025).
+> than atrophy rate. *Cortex* (2026).
 
 ---
 
